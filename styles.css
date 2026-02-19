@@ -1,0 +1,51 @@
+body {
+  background-color: white;
+}
+
+.testbtn {
+  background-color: #04AA6D;
+  color: white;
+  font-size: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.secPage { /* second page styling ajhsdaasd*/
+  width:200px;
+  margin:auto;
+  background: rgba(29, 29, 29, 0.24);
+  padding-top: 50px;
+  padding-right: 80px;
+  padding-bottom: 50px;
+  padding-left: 80px; 
+}
+
+
+.header {
+  width:300px;
+  margin:auto;
+  background: rgba(207, 207, 207, 0.5); ;
+  border-radius: 20px;
+  padding-top: 50px;
+  padding-right: 30px;
+  padding-bottom: 50px;
+  padding-left: 80px;
+}
+
+/* para sa button */
+a:link, a:visited {
+  background-color: white;
+  color: black;
+  border: 2px solid green;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover, a:active {
+  background-color: green;
+  color: white;
+}
