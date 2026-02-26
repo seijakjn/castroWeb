@@ -21,7 +21,7 @@
       <p>Backend Developer and Software Engineer. FSUU Student.</p>
       <div class = "profButtons">
         <button class="button" onclick="document.location='https://github.com/seijakjn'">Github <i class="fa fa-github"></i></button>
-        <button class="button" onclick="document.location='/contact.html'">Email <i class="fa fa-envelope"></i></button>
+        <button class="button" onclick="openForm()">Email <i class="fa fa-envelope"></i></button>
         <button class="button" onclick="document.location='https://www.linkedin.com/in/joannes-jr-castro-a392773b3/'">LinkedIn <i class="fa-brands fa-linkedin"></i></button>
       </div>
     </div>
@@ -96,10 +96,35 @@
     <p>Find me!</p>
       <div>
         <button class="button" onclick="document.location='https://github.com/seijakjn'">Github <i class="fa fa-github"></i></button>
-        <button class="button" onclick="document.location='/contact.html'">Email <i class="fa fa-envelope"></i></button>
+        <button class="button" onclick="openForm()">Email <i class="fa fa-envelope"></i></button>
       </div>
   </div>
 </div>
+
+
+<div class="form-popup" id="contactForm">
+  <form class="form-container">
+    <h1>message me.</h1>
+
+    <label>Email</label>
+    <input type="text" placeholder="Your Email" required>
+    <label>Message</label>
+    <input type="text" placeholder="Your Message" required>
+
+    <button type="submit" class="btn">Send</button>
+    <button type="button" class="btn cancel" onclick="closeForm()">Close</button>
+  </form>
+</div>
+
+<script>
+  function openForm() {
+    document.getElementById("contactForm").style.display = "block";
+  }
+
+  function closeForm() {
+    document.getElementById("contactForm").style.display = "none";
+  }
+</script>
 
 </body>
 </html>
